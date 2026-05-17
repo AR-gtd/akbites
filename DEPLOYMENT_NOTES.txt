@@ -1,0 +1,5 @@
+Deployment steps:
+1. Create a new GitHub repository.
+2. Push this project folder.
+3. Deploy with Vercel, Netlify, or GitHub Pages.
+4. Add the deployed URL and GitHub link before final submission.
