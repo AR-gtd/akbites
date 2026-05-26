@@ -1,10 +1,10 @@
 import { Link } from 'react-router-dom';
 import DishCard from '../components/DishCard';
-import heroImage from '../assets/hero-restaurant.svg';
-import interiorImage from '../assets/restaurant-interior.svg';
-import food1 from '../assets/food-1.svg';
-import food2 from '../assets/food-2.svg';
-import food3 from '../assets/food-3.svg';
+import heroImage from '../assets/8b1ad52536af38c5f251be15077f2de3.jpg';
+import interiorImage from '../assets/8b1ad52536af38c5f251be15077f2de3.jpg';
+import food1 from '../assets/c0523c9509a61b8ea03bd47359ea561b.jpg';
+import food2 from '../assets/17c958a05145a783930b56bfb2a585f5.jpg';
+import food3 from '../assets/411ea0b4a9c23fae3a27e2767d5adf79.jpg';
 
 const featuredDishes = [
   {

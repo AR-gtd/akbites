@@ -33,7 +33,7 @@ function MenuPage() {
       <PageHeader
         eyebrow="Our Menu"
         title="Simple food made with care"
-        description="This page presents different categories of dishes in a clear and user-friendly layout."
+        description="Explore popular Lebanese dishes presented in a clear layout."
       />
 
       <section className="section">
